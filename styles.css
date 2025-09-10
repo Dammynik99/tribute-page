@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0px ;
+}
+body{
+    background-color: blanchedalmond;
+    text-align: justify;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+header{
+    margin: 10px 10px;
+    position: relative;
+    text-align: center;
+}
+body{
+    padding:20px 20px;
+}
+h1{
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+.about p{
+    font-size: 14px;
+    line-height: 1.5;
+}
+ 
+@media (max-width: 768px){
+    body{
+        padding: 20px;
+    }
+    h1{
+        font-size: 25px;
+        margin-bottom: 10px;
+    }
+    header{
+        margin: 20px;
+    }
+
+}
+
